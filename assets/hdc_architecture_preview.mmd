@@ -1,0 +1,40 @@
+flowchart TB
+    A[Runtime Request] --> B[Runtime Authority]
+    B --> C[Runtime Contracts]
+    C --> D[Lane-Based Execution]
+    D --> E[Trace / Evidence Layer]
+    E --> F[Artifact Validation]
+    F --> G[Pattern Mining]
+    G --> H[Concept Formation]
+    H --> I[Promotion Gates]
+    I --> J[Retrieval / Application]
+    J --> K[Runtime Verdict]
+    K --> L[Bounded Capability Claims]
+
+    subgraph Lanes[Bounded Execution Lanes]
+      D1[Language Lane]
+      D2[Code Lane]
+      D3[Governance Lane]
+      D4[Logic / Structured Lanes]
+    end
+
+    D --> D1
+    D --> D2
+    D --> D3
+    D --> D4
+    D1 --> E
+    D2 --> E
+    D3 --> E
+    D4 --> E
+
+    subgraph Guardrails[Governance Guardrails]
+      G1[No Hidden Authority]
+      G2[No Overclaim]
+      G3[Fail-Closed Boundary]
+      G4[Evidence Before Promotion]
+    end
+
+    B -.-> G1
+    K -.-> G2
+    C -.-> G3
+    I -.-> G4

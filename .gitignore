@@ -1,0 +1,10 @@
+.env
+*.key
+*.pem
+__pycache__/
+.DS_Store
+
+# Excluded from public repository
+docs/GITHUB_UPLOAD_CHECKLIST.md
+email.md
+v2/
