@@ -108,5 +108,5 @@ This preview is intended for AI governance researchers, AI-assisted development 
 
 **Tri Nguyen Minh**  
 Independent AI Researcher, Vietnam  
-Email: `[hdc.research.contact]@[gmail].[com]`  
+Email: `hdc.research.contact [at] gmail [dot] com`  
 
