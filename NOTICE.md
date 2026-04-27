@@ -10,4 +10,4 @@ For research discussion or support inquiries, contact:
 
 Tri Nguyen Minh  
 Independent AI Researcher, Vietnam  
-Email: `[hdc.research.contact]@[gmail].[com]`
+Email: `hdc.research.contact [at] gmail [dot] com`
